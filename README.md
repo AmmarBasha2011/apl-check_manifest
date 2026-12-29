@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة check_manifest للغة APL
 
 مكتبة check_manifest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `check_manifest`.
